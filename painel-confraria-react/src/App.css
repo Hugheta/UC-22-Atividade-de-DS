@@ -1,0 +1,53 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #15121c;
+  color: #f4e8c1;
+}
+
+.mural {
+  width: 90%;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #25202d;
+  border: 2px solid #8d6b32;
+  border-radius: 12px;
+}
+
+.mural h1 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.ficha-cacador,
+.ficha-criatura {
+  padding: 20px;
+  margin: 15px 0;
+  background: #332b3d;
+  border-radius: 8px;
+  border: 1px solid #62536e;
+}
+
+.ficha-cacador h2,
+.ficha-criatura h2 {
+  margin-top: 0;
+  color: #e8bd5a;
+}
+
+.ficha-cacador p,
+.ficha-criatura p {
+  margin: 8px 0;
+}
+
+.selo-veterano {
+  padding: 5px;
+  margin: 15px 0;
+  border: 3px solid #d4a72c;
+  border-radius: 10px;
+  background: #3a3020;
+}
